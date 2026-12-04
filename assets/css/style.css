@@ -297,6 +297,35 @@ footer.site {
   text-align: center;
 }
 
+.year-filter {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+  font-size: 13px;
+  color: var(--ink2);
+}
+
+.year-filter label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.year-filter select {
+  width: auto;
+  min-width: 100px;
+  padding: 6px 8px;
+  font: inherit;
+  font-size: 13px;
+}
+
+.en-inline {
+  font-size: 11px;
+  color: var(--ink3);
+}
+
 .pagination {
   display: flex;
   align-items: center;
